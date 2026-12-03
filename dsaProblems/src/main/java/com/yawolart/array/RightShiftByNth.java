@@ -2,7 +2,7 @@ package com.yawolart.array;
 
 public class RightShiftByNth {
     public static void main(String[] args) {
-        int n = 6;
+        int n = 1;
         int[] arr = {1,2,3,4,5};
         shiftNth(arr,n);
         System.out.print("Right shift by " + n + ": ");
