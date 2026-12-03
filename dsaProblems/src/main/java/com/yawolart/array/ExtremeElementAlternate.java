@@ -2,7 +2,8 @@ package com.yawolart.array;
 
 //print extreme elements in alternate manner
 //1,2,3,4,5 -> 1,5,2,4,3
-
+//TC - O(N)
+//SC - O(1) + O(1)
 public class ExtremeElementAlternate {
     public static void main(String[] args) {
         int[] arr = {1,2,3,4,5,6};
