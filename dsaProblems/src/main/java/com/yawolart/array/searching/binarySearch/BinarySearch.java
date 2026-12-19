@@ -1,4 +1,4 @@
-package com.yawolart.array.searching;
+package com.yawolart.array.searching.binarySearch;
 
 public class BinarySearch {
     public static void main(String[] args) {
@@ -20,7 +20,7 @@ public class BinarySearch {
             //instead use this
             //end - start will never cause overflow;
             mid = start + ((end-start)/2);
-            
+
             if(arr[mid]<item){
                 start = mid+1;
             }else if(arr[mid]>item){
