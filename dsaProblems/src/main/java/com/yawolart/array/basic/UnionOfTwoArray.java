@@ -1,4 +1,4 @@
-package com.yawolart.array;
+package com.yawolart.array.basic;
 
 import java.util.Arrays;
 

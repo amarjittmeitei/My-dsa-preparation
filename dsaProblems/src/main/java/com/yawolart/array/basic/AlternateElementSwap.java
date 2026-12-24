@@ -1,4 +1,4 @@
-package com.yawolart.array;
+package com.yawolart.array.basic;
 
 public class AlternateElementSwap {
     public static void main(String[] args) {

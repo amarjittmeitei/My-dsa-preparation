@@ -1,4 +1,4 @@
-package com.yawolart.array;
+package com.yawolart.array.basic;
 
 //Some of all positive numbers and sum of all negative numbers
 //in an array

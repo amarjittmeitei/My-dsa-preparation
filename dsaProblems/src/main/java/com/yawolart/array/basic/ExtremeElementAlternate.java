@@ -1,4 +1,4 @@
-package com.yawolart.array;
+package com.yawolart.array.basic;
 
 //print extreme elements in alternate manner
 //1,2,3,4,5 -> 1,5,2,4,3

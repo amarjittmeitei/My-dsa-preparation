@@ -1,4 +1,4 @@
-package com.yawolart.array.kandanesAlgo;
+package com.yawolart.array.kadanesAlgo;
 /*
        TO FIND: Can the array divide into two subarray that have equal sum
 */
