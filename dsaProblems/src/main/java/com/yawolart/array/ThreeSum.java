@@ -8,6 +8,7 @@ public class ThreeSum {
                 hasTripletSum(arr,target));
     }
 
+    //TC: O(N^2), SC: O(1)
     private static boolean hasTripletSum(int[] arr, int target) {
         // code Here
 
