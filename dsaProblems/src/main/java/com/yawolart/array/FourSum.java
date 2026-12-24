@@ -1,5 +1,6 @@
 package com.yawolart.array;
 
+//in this way we can find other 5 sum, 6 sum ....
 public class FourSum {
     public static void main(String[] args) {
         int[] arr = {1, 0, -1, 0, -2, 2};
