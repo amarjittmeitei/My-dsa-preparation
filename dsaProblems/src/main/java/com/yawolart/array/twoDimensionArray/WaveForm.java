@@ -9,7 +9,7 @@ package com.yawolart.array.twoDimensionArray;
         9   10  11  12
     Output:-
         1, 5, 9, 10, 6, 2, 3, 7, 11, 12, 8, 4
-*/
+*/      
 
 public class WaveForm {
     public static void main(String[] args) {
