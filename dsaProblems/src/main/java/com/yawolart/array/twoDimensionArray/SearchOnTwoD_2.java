@@ -5,11 +5,11 @@ package com.yawolart.array.twoDimensionArray;
 public class SearchOnTwoD_2 {
     public static void main(String[] args) {
         int[][] arr = {
-                {4,8,15,25,60},
-                {18,22,26,42,80},
-                {36,40,45,68,104},
-                {48,50,72,83,130},
-                {70,99,114,128,170}
+                {4,  8,   15,  25,  60},
+                {18, 22,  26,  42,  80},
+                {36, 40,  45,  68,  104},
+                {48, 50,  72,  83,  130},
+                {70, 99,  114, 128, 170}
         };
         int target = 50;
 
