@@ -1,5 +1,7 @@
 package com.yawolart.array.twoDimensionArray;
 
+//search on a 2d array that are row wise sorted
+
 public class BinarySearchTwoD {
     public static void main(String[] args) {
         int[][] arr = {
